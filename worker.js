@@ -32,6 +32,7 @@ export default {
         if (publicPath.startsWith('/api/public/') ||
             /^\/entreprise\/\d+$/.test(publicPath) ||
             publicPath === '/api/nyxia/chat' ||
+            publicPath === '/llms.txt' ||
             publicPath === '/favicon.ico') {
           return publicSiteWorker.fetch(request, env);
         }
